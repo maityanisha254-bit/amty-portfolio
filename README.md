@@ -40,7 +40,7 @@ A personal productivity platform that transforms everyday routines and self-impr
 ## Run Locally
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/maityanisha254-bit/amty-portfolio.git
 cd amty-portfolio
 npm install
 npm run dev
